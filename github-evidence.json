@@ -1,0 +1,170 @@
+[
+  {
+    "repo": "scrapy/scrapy",
+    "url": "https://github.com/scrapy/scrapy",
+    "checked_at": "2026-11-01T07:15:46.525632+00:00",
+    "archived": false,
+    "pushed_at": "2026-10-30T14:10:15Z",
+    "default_branch": "master",
+    "license": {
+      "key": "bsd-3-clause",
+      "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "spdx_id": "BSD-3-Clause",
+      "url": "https://api.github.com/licenses/bsd-3-clause",
+      "node_id": "MDc6TGljZW5zZTU="
+    },
+    "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
+    "head_sha": "51c10b14fca6d272587a5c23cf3ae8effdff16cd",
+    "license_url": "https://github.com/scrapy/scrapy/blob/master/LICENSE"
+  },
+  {
+    "repo": "microsoft/playwright-python",
+    "url": "https://github.com/microsoft/playwright-python",
+    "checked_at": "2026-11-01T07:15:46.525884+00:00",
+    "archived": false,
+    "pushed_at": "2026-10-30T20:03:49Z",
+    "default_branch": "main",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "description": "Python version of the Playwright testing and automation library.",
+    "head_sha": "637cb1b859b869e796b971d7100fa02b3f17aadb",
+    "license_url": "https://github.com/microsoft/playwright-python/blob/main/LICENSE"
+  },
+  {
+    "repo": "DIYgod/RSSHub",
+    "url": "https://github.com/DIYgod/RSSHub",
+    "checked_at": "2026-11-01T07:15:46.525964+00:00",
+    "archived": false,
+    "pushed_at": "2026-11-01T02:38:36Z",
+    "default_branch": "master",
+    "license": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "spdx_id": "AGPL-3.0",
+      "url": "https://api.github.com/licenses/agpl-3.0",
+      "node_id": "MDc6TGljZW5zZTE="
+    },
+    "description": "🧡 Everything is RSSible",
+    "head_sha": "3afc108d0bf486930037d615a4cd29f16a98e9d4",
+    "license_url": "https://github.com/DIYgod/RSSHub/blob/master/LICENSE"
+  },
+  {
+    "repo": "NanmiCoder/MediaCrawler",
+    "url": "https://github.com/NanmiCoder/MediaCrawler",
+    "checked_at": "2026-11-01T07:15:46.526009+00:00",
+    "archived": false,
+    "pushed_at": "2026-10-27T00:36:40Z",
+    "default_branch": "main",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "description": "小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫",
+    "head_sha": "68d9ef1c1da22eab75940dfd7cec259907006538",
+    "license_url": "https://github.com/NanmiCoder/MediaCrawler/blob/main/LICENSE"
+  },
+  {
+    "repo": "unclecode/crawl4ai",
+    "url": "https://github.com/unclecode/crawl4ai",
+    "checked_at": "2026-11-01T07:15:46.526046+00:00",
+    "archived": false,
+    "pushed_at": "2026-10-30T15:02:02Z",
+    "default_branch": "main",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "description": "Open-source web crawler and scraper for LLMs and AI agents: any website into clean, LLM-ready Markdown. Run it yourself, or use Crawl4AI Cloud with one key. Join our Discord https://discord.gg/VuxzM8mtf",
+    "head_sha": "888299fb5f0b82181897dc0e61bfb4b036f0aea5",
+    "license_url": "https://github.com/unclecode/crawl4ai/blob/main/LICENSE"
+  },
+  {
+    "repo": "WenjieDu/AutoScraper",
+    "url": "https://github.com/WenjieDu/AutoScraper",
+    "checked_at": "2026-11-01T07:15:46.526120+00:00",
+    "metadata_error": "HTTP Error 404: Not Found",
+    "commits_error": "HTTP Error 404: Not Found",
+    "license_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "repo": "adbar/trafilatura",
+    "url": "https://github.com/adbar/trafilatura",
+    "checked_at": "2026-11-01T07:15:46.526175+00:00",
+    "archived": false,
+    "pushed_at": "2026-10-30T17:05:47Z",
+    "default_branch": "master",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "description": "Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML",
+    "head_sha": "43ca3d4d656d7a5495708f1fca159cdbd5715b5d",
+    "license_url": "https://github.com/adbar/trafilatura/blob/master/LICENSE"
+  },
+  {
+    "repo": "rapidfuzz/RapidFuzz",
+    "url": "https://github.com/rapidfuzz/RapidFuzz",
+    "checked_at": "2026-11-01T07:15:46.526226+00:00",
+    "archived": false,
+    "pushed_at": "2026-10-26T00:27:23Z",
+    "default_branch": "main",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "description": "Rapid fuzzy string matching in Python using various string metrics",
+    "head_sha": "09328422916b13181238660cd3b23a71905d1ec9",
+    "license_url": "https://github.com/rapidfuzz/RapidFuzz/blob/main/LICENSE"
+  },
+  {
+    "repo": "APScheduler/APScheduler",
+    "url": "https://github.com/APScheduler/APScheduler",
+    "checked_at": "2026-11-01T07:15:46.526268+00:00",
+    "metadata_error": "HTTP Error 404: Not Found",
+    "commits_error": "HTTP Error 404: Not Found",
+    "license_error": "HTTP Error 404: Not Found"
+  },
+  {
+    "repo": "jackwener/OpenCLI",
+    "url": "https://github.com/jackwener/OpenCLI",
+    "archived": false,
+    "pushed_at": "2026-10-26T07:53:40Z",
+    "default_branch": "main",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "head_sha": "97dc0cd5214b9602bcda78d7422f231ee8a803e9",
+    "license_url": "https://github.com/jackwener/OpenCLI/blob/main/LICENSE"
+  },
+  {
+    "repo": "liangyaopei/doubanCrawler",
+    "url": "https://github.com/liangyaopei/doubanCrawler",
+    "archived": false,
+    "pushed_at": "2019-04-04T02:11:37Z",
+    "default_branch": "master",
+    "license": null,
+    "head_sha": "03c578f6aaccaf670d3b3ac0e419f184368c3be9",
+    "/license": "HTTP Error 404: Not Found"
+  }
+]

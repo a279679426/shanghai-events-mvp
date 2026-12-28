@@ -1,0 +1,206 @@
+[
+  {
+    "id": "library",
+    "url": "https://www.library.sh.cn/activity?libraryId=1&type=all",
+    "checked_at": "2026-11-01T07:15:26.730557+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "https://www.library.sh.cn/activity?libraryId=1&type=all",
+      "bytes": 64918,
+      "content_type": "text/html; charset=utf-8"
+    },
+    "robots": {
+      "error": "HTTP Error 404: Not Found"
+    }
+  },
+  {
+    "id": "huodongxing",
+    "url": "https://www.huodongxing.com/eventlist?city=%E4%B8%8A%E6%B5%B7",
+    "checked_at": "2026-11-01T07:15:26.731072+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "https://www.huodongxing.com/eventlist?city=%E4%B8%8A%E6%B5%B7",
+      "bytes": 125925,
+      "content_type": "text/html; charset=utf-8"
+    },
+    "robots": {
+      "status": 200,
+      "final_url": "https://www.huodongxing.com/robots.txt",
+      "bytes": 1139,
+      "content_type": "text/plain; charset=utf-8",
+      "body": "﻿User-Agent: *\r\nAllow: /events\r\nAllow: /channel\r\nAllow: /topic\r\nAllow: /zhubanfang\r\nAllow: /event/\r\nAllow: /go/\r\nAllow: /news/\r\nAllow: /org/\r\nAllow: /bbx/\r\nAllow: /$\r\nDisallow: /Content/\r\nDisallow: /account/\r\nDisallow: /qrcode/\r\nDisallow: /hdxticket/\r\nDisallow: /user/\r\nDisallow: /people/\r\nDisallow: /console/\r\nDisallow: /myevent/\r\nDisallow: /applogin/\r\nDisallow: /pay/\r\nDisallow: /eventadmin/\r\nDisallow: /orgadmin/\r\nDisallow: /wxpaylogin\r\nDisallow: /profile\r\nDisallow: /myevents\r\nDisallow: /create\r\nDisallow: /file/\r\nDisallow: /logo/\r\nDisallow: /ueditor/\r\nDisallow: /mycouponbag\r\nDisallow: /myorg/\r\nDisallow: /roomservice/\r\nDisallow: /v2/\r\nDisallow: /v3/\r\nDisallow: /v4/\r\nDisallow: /gt3\r\nDisallow: /hdxapp-api/\r\nDisallow: /pass/\r\nDisallow: /login\r\nDisallow: /login1\r\nDisallow: /login2\r\nDisallow: /login3\r\nDisallow: /login4\r\nDisallow: /login5\r\nDisallow: /register\r\nDisallow: /applogin/\r\nDisallow: /mytickets/\r\nDisallow: /createqevent\r\nDisallow: /editqevent\r\nDisallow: /createV3\r\nDisallow: /createcourse\r\nDisallow: /createonlineevent\r\nDisallow: /createliveevent\r\nDisallow: /*.jpg$\r\nDisallow: /*.png$\r\nDisallow: /*.gif$\r\nDisallow: /*.jpeg$"
+    }
+  },
+  {
+    "id": "shoac",
+    "url": "https://www.shoac.com.cn/",
+    "checked_at": "2026-11-01T07:15:26.731155+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "https://www.shoac.com.cn/",
+      "bytes": 3090,
+      "content_type": "text/html; charset=utf-8"
+    },
+    "robots": {
+      "status": 200,
+      "final_url": "https://www.shoac.com.cn/robots.txt",
+      "bytes": 3090,
+      "content_type": "text/html; charset=utf-8",
+      "body": "<!DOCTYPE html>\n<html lang=\"\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\" />\n    <script src=\"https://o.alicdn.com/captcha-frontend/aliyunCaptcha/AliyunCaptcha.js\"></script>\n    <script src=\"https://turing.captcha.qcloud.com/TJCaptcha.js\"></script>\n    <link rel=\"icon\" href=\"https://res.polyt.cn/dypc-web/favicon.ico\" />\n    <title>上海东方艺术中心管理有限公司</title>\n  <link href=\"https://res.polyt.cn/dypc-web/js/AccountSecurity.2d6b68f5.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/ChangeMobile.6a73978e.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/ChangePassword.95e9028a.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/ChangePassword~ElectronicPurse~message.b0c83378.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/ElectronicPurse.76aba210.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/ElectronicPurse~order~orderPay.a86ee96b.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/MyOrder.31867305.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/MyOrder~orderPay.403d9817.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/RealName.80c87e07.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/about.d63d105c.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/about~detail.a1fdfdfe.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/detail.4e7e1d62.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/detail~order~orderPay.e7d2f614.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/integralMall.9bfcd0ad.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/layout.20cd0072.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/message.5c209b67.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/order.ef3400c9.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/orderPay.05b76ac9.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/userCenter.c461eec1.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/viewer.e975c399.js\" rel=\"prefetch\"><link href=\"https://res.polyt.cn/dypc-web/js/app.d027400b9318ba62c3af.js\" rel=\"preload\" as=\"script\"><link href=\"https://res.polyt.cn/dypc-web/js/chunk-vendors.c2e74b67.js\" rel=\"preload\" as=\"script\"></head>\n  <body>\n    <noscript>\n      <strong\n        >We're sorry but  doesn't wor"
+    }
+  },
+  {
+    "id": "huangpu",
+    "url": "https://www.hpqwhg.cn/",
+    "checked_at": "2026-11-01T07:15:26.731201+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "https://www.hpqwhg.cn/",
+      "bytes": 47379,
+      "content_type": "text/html; charset=utf-8"
+    },
+    "robots": {
+      "status": 200,
+      "final_url": "https://www.hpqwhg.cn/robots.txt",
+      "bytes": 430,
+      "content_type": "text/html",
+      "body": "﻿<!DOCTYPE html>\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head>\r\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\r\n    <title></title>\r\n</head>\r\n<body>\r\n    <div style=' font-size:20px; color:#333333; margin:210px auto;text-align: center'>\r\n        错误<span style=' color:#F00;'>404</span>，您访问的资源不存在，请向相关人员报告错误信息。<br />\r\n    </div>\r\n</body>\r\n</html>\r\n"
+    }
+  },
+  {
+    "id": "wenhuayun",
+    "url": "https://www.wenhuayun.cn/",
+    "checked_at": "2026-11-01T07:15:26.731241+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "https://www.wenhuayun.cn/",
+      "bytes": 295,
+      "content_type": "text/html;charset=UTF-8"
+    },
+    "robots": {
+      "error": "HTTP Error 404: Not Found"
+    }
+  },
+  {
+    "id": "shqyg",
+    "url": "https://www.shqyg.com/",
+    "checked_at": "2026-11-01T07:15:26.731279+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "https://www.shqyg.com/",
+      "bytes": 61992,
+      "content_type": "text/html; charset=utf-8"
+    },
+    "robots": {
+      "error": "HTTP Error 404: Not Found"
+    }
+  },
+  {
+    "id": "douban",
+    "url": "https://shanghai.douban.com/events/week-all",
+    "checked_at": "2026-11-01T07:15:26.731331+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "https://shanghai.douban.com/events/week-all",
+      "bytes": 66090,
+      "content_type": "text/html; charset=utf-8"
+    },
+    "robots": {
+      "error": "HTTP Error 404: Not Found"
+    }
+  },
+  {
+    "id": "museum",
+    "url": "https://www.shanghaimuseum.net/",
+    "checked_at": "2026-11-01T07:15:26.731407+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "https://www.shanghaimuseum.net/mu/frontend/pg/index",
+      "bytes": 57303,
+      "content_type": "text/html;charset=utf-8"
+    },
+    "robots": {
+      "error": "HTTP Error 404: Not Found"
+    }
+  },
+  {
+    "id": "shgtheatre",
+    "url": "https://www.shgtheatre.com/shtheatre/",
+    "checked_at": "2026-11-01T07:15:26.731467+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "https://www.shgtheatre.com/shtheatre/",
+      "bytes": 3806,
+      "content_type": "text/html; charset=utf-8"
+    },
+    "robots": {
+      "error": "HTTP Error 404: Not Found"
+    }
+  },
+  {
+    "id": "opendata",
+    "url": "https://data.sh.gov.cn/",
+    "checked_at": "2026-11-01T07:15:26.731513+00:00",
+    "page": {
+      "error": "HTTP Error 412: Precondition Failed"
+    },
+    "robots": {
+      "error": "HTTP Error 404: Not Found"
+    }
+  },
+  {
+    "id": "museum_new",
+    "url": "https://www.shanghaimuseum.cn/",
+    "checked_at": "2026-11-01T07:18:55.089057+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "https://www.shanghaimuseum.cn/mu/frontend/pg/index",
+      "bytes": 56807,
+      "content_type": "text/html;charset=utf-8"
+    }
+  },
+  {
+    "id": "wenhuayun_actual",
+    "url": "https://www.wenhuayun.cn/frontIndex/index.do",
+    "checked_at": "2026-11-01T07:18:55.089333+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "http://www.wenhuayun.cn/frontIndex/phoneIndex.do",
+      "bytes": 5320,
+      "content_type": "text/html;charset=UTF-8"
+    }
+  },
+  {
+    "id": "wenhuayun_huangpu",
+    "url": "https://whymss.wenhuayun.cn/sh/index_common.html?sectionId=9fce4977e02348118e14726895cbd77a",
+    "checked_at": "2026-11-01T07:18:55.089420+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "https://whymss.wenhuayun.cn/sh/index_common.html?sectionId=9fce4977e02348118e14726895cbd77a",
+      "bytes": 34716,
+      "content_type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "id": "damai",
+    "url": "https://www.damai.cn/",
+    "checked_at": "2026-11-01T07:18:55.089473+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "https://www.damai.cn/",
+      "bytes": 16756,
+      "content_type": "text/html;charset=UTF-8"
+    }
+  },
+  {
+    "id": "maoyan",
+    "url": "https://show.maoyan.com/",
+    "checked_at": "2026-11-01T07:18:55.089516+00:00",
+    "page": {
+      "status": 200,
+      "final_url": "https://show.maoyan.com/",
+      "bytes": 621466,
+      "content_type": "text/html; charset=utf-8"
+    }
+  }
+]

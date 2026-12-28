@@ -1,0 +1,23 @@
+{
+  "library": {
+    "enabled": false,
+    "terms_reviewed": false,
+    "basis_reference": "",
+    "robots_missing_reviewed": false,
+    "publication_allowed": false
+  },
+  "huodongxing": {
+    "enabled": false,
+    "terms_reviewed": false,
+    "basis_reference": "",
+    "robots_missing_reviewed": false,
+    "publication_allowed": false
+  },
+  "douban": {
+    "enabled": false,
+    "terms_reviewed": false,
+    "basis_reference": "",
+    "robots_missing_reviewed": false,
+    "publication_allowed": false
+  }
+}

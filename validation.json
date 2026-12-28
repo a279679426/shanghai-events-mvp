@@ -1,0 +1,140 @@
+{
+  "checked_at": "2026-11-01T07:27:00.649030+00:00",
+  "python": "3.15.0",
+  "platform": "Darwin",
+  "dependencies": {
+    "beautifulsoup4": "4.14.2",
+    "soupsieve": "3.0.4",
+    "typing_extensions": "4.16.0"
+  },
+  "unit_tests": {
+    "passed": 20,
+    "failed": 0
+  },
+  "cli_checks": [
+    {
+      "command": [
+        "collector.py",
+        "ingest",
+        "--source",
+        "library",
+        "--html",
+        "fixtures/library.html",
+        "--db",
+        "<temporary>/demo.sqlite"
+      ],
+      "output": {
+        "source": "library",
+        "parsed": 1,
+        "queued_for_review": 1,
+        "publicly_published": 0
+      }
+    },
+    {
+      "command": [
+        "collector.py",
+        "ingest",
+        "--source",
+        "huodongxing",
+        "--html",
+        "fixtures/huodongxing.html",
+        "--db",
+        "<temporary>/demo.sqlite"
+      ],
+      "output": {
+        "source": "huodongxing",
+        "parsed": 1,
+        "queued_for_review": 1,
+        "publicly_published": 0
+      }
+    },
+    {
+      "command": [
+        "collector.py",
+        "ingest",
+        "--source",
+        "douban",
+        "--html",
+        "fixtures/douban.html",
+        "--db",
+        "<temporary>/demo.sqlite"
+      ],
+      "output": {
+        "source": "douban",
+        "parsed": 1,
+        "queued_for_review": 1,
+        "publicly_published": 0
+      }
+    },
+    {
+      "command": [
+        "collector.py",
+        "ingest",
+        "--source",
+        "library",
+        "--html",
+        "fixtures/library.html",
+        "--db",
+        "<temporary>/demo.sqlite"
+      ],
+      "output": {
+        "source": "library",
+        "parsed": 1,
+        "queued_for_review": 1,
+        "publicly_published": 0
+      }
+    },
+    {
+      "command": [
+        "collector.py",
+        "export",
+        "--db",
+        "<temporary>/demo.sqlite",
+        "--out",
+        "<temporary>/demo.json"
+      ],
+      "output": {
+        "exported": 3,
+        "out": "<temporary>/demo.json",
+        "publicly_published": 0
+      }
+    },
+    {
+      "command": [
+        "collector.py",
+        "import-json",
+        "fixtures/submission.json",
+        "--db",
+        "<temporary>/demo.sqlite"
+      ],
+      "output": {
+        "imported": 1,
+        "publicly_published": 0
+      }
+    },
+    {
+      "command": [
+        "collector.py",
+        "export",
+        "--db",
+        "<temporary>/demo.sqlite",
+        "--out",
+        "<temporary>/demo.json"
+      ],
+      "output": {
+        "exported": 4,
+        "out": "<temporary>/demo.json",
+        "publicly_published": 0
+      }
+    }
+  ],
+  "assertions": [
+    "3 synthetic records after 4 ingests",
+    "3 revisions after replay",
+    "1 manual duplicate candidate",
+    "4 records after organizer import",
+    "empty response failure preserved all stored records"
+  ],
+  "network_during_cli_validation": false,
+  "publicly_published": 0
+}

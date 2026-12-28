@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-11-01T15:18:55+08:00",
+  "scope": "one cached live response per source; no pagination, detail-page or authorization validation",
+  "results": [
+    {
+      "source": "library",
+      "parsed": 5,
+      "with_title": 5,
+      "with_start": 4,
+      "with_location": 5,
+      "categories": {
+        "culture": 3,
+        "unclassified": 0,
+        "entertainment": 0,
+        "social": 2
+      },
+      "publicly_published": 0
+    },
+    {
+      "source": "huodongxing",
+      "parsed": 12,
+      "with_title": 12,
+      "with_start": 12,
+      "with_location": 12,
+      "categories": {
+        "culture": 0,
+        "unclassified": 12,
+        "entertainment": 0,
+        "social": 0
+      },
+      "publicly_published": 0
+    },
+    {
+      "source": "douban",
+      "parsed": 10,
+      "with_title": 10,
+      "with_start": 10,
+      "with_location": 10,
+      "categories": {
+        "culture": 1,
+        "unclassified": 3,
+        "entertainment": 6,
+        "social": 0
+      },
+      "publicly_published": 0
+    }
+  ],
+  "distinct_source_records": 27,
+  "revisions_after_two_ingests": 27
+}
