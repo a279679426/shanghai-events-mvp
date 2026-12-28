@@ -1,6 +1,8 @@
 # Shanghai Event Collector
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/shanghai-events-mvp.html)
+
+## How can I deduplicate event listings from HTML files with SQLite?
 
 Normalize public event pages and organizer submissions into a common format. Deduplicate in SQLite and export a review queue as JSON.
 
@@ -23,6 +25,8 @@ A fresh database should produce one parsed event, one queued for review and zero
 ```
 
 ## Usage notes
+
+20 tests passed. The fictional input yielded one pending entry and zero publications.
 
 Run `python -m unittest discover -s tests` for the 20-test suite. Check access, display and registration permissions separately for live sources.
 
