@@ -1,17 +1,31 @@
-# shanghai-events-mvp
+# Shanghai Event Collector
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Prototype collector for public Shanghai event listings.**
+Normalize public event pages and organizer submissions into a common format. Deduplicate in SQLite and export a review queue as JSON.
 
-Inspect the collector and its source configuration before running a local sample.
+## Quick start
 
-## Getting started
+Use Python 3.11+ in a virtual environment. Start with a fictional library event. The example makes no requests to event sites.
 
-Follow the collector README and configure any external sources for your environment.
+```sh
+python -m pip install -r requirements.txt
+python collector.py ingest --source library --html fixtures/library.html --db demo.sqlite
+python collector.py export --db demo.sqlite --out demo.json
+```
 
-See the [project setup and source notes](README.md) for its configuration and runtime details.
+A fresh database should produce one parsed event, one queued for review and zero published. Import the fixture again to check for duplicates.
 
-## Project entry point
+## Import result
 
-[collector.py](collector.py)
+```json
+{"source":"library","parsed":1,"queued_for_review":1,"publicly_published":0}
+```
+
+## Usage notes
+
+Run `python -m unittest discover -s tests` for the 20-test suite. Check access, display and registration permissions separately for live sources.
+
+## Files and resources
+
+[collector.py](collector.py) · [fixtures/library.html](fixtures/library.html) · [fixtures/submission.json](fixtures/submission.json) · [tests/test_collector.py](tests/test_collector.py) · [Detailed guide (Chinese)](GUIDE.zh-CN.md)
